@@ -55,3 +55,9 @@ The circuit and experiments are from Kapate et al., *Nature Energy* **11**, 1480
 Both source files are from Stephen Kang's Harvard Dataverse v1 deposit under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The included `data/eis.db` is unchanged and has SHA-256 `a91bab24398ff759cfdc12d52e5b671fffa4669613158488f0bfacfd491fc7bf`. The figure and the analysis outputs are derived from the deposit. [Versioned dataset](https://doi.org/10.7910/DVN/CIS2J4)
 
 The file `reference/fig4-octave.csv` records the numeric columns from the seven 100-row tables produced by the Fig. 4 MATLAB script in GNU Octave 7.3.0. A compatibility adapter captured the table inputs and exposed the unchanged local `calcZ` function to Octave. The CSV uses the plotting convention `−Im(Z)`. The source script has SHA-256 `73b0f36ebe197a1dad4215b4e635d3748a12b3e71e6fe52c7a26665ffc0f8629`. [Deposited MATLAB script](https://dataverse.harvard.edu/api/access/datafile/14081660)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+Kang's deposited impedance database and MATLAB script retain their CC0 1.0 dedication. The values in `reference/fig4-octave.csv` are numerical outputs from that script.
