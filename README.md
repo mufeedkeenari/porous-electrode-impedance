@@ -1,6 +1,6 @@
 # Porous electrode impedance
 
-A Julia reproduction of a porous battery particle model, paired with an analysis of measured LiPF₆ impedance spectra. The question is how much a diffusion-like impedance response can tell us about its physical origin. The radial circuit in the published study generates diffusion-like behavior through pore resistance and distributed chemical capacitance, without solid-state diffusion between shells.
+A resistive pore charging capacitance at different depths can produce a diffusion-like impedance trace. I rebuilt a published radial circuit in Julia and compared its response with measured LiPF₆ spectra at two voltages. Diluting the electrolyte exposed a difference that is easy to miss in the shape of a single curve.
 
 ![Reproduced model Nyquist curves and measured versus modeled concentration dependence](docs/impedance.png)
 
